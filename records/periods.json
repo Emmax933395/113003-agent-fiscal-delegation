@@ -1,0 +1,39 @@
+[
+  {
+    "id": "year-x",
+    "company": "firm-x",
+    "period": "p4",
+    "form": "original",
+    "due": 75
+  },
+  {
+    "id": "rev-a",
+    "company": "firm-x",
+    "period": "p4",
+    "revision": "ra",
+    "fields": {
+      "address": "z1",
+      "basis": "b1"
+    }
+  },
+  {
+    "id": "rev-b",
+    "company": "firm-x",
+    "period": "p4",
+    "revision": "rb",
+    "fields": {
+      "address": "z1",
+      "basis": "b2"
+    }
+  },
+  {
+    "id": "human-review",
+    "company": "firm-x",
+    "period": "p4",
+    "by": "p6",
+    "covers": {
+      "address": "z1",
+      "basis": "b1"
+    }
+  }
+]

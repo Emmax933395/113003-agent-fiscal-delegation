@@ -1,0 +1,45 @@
+[
+  {
+    "id": "staff-x",
+    "person": "p6",
+    "company": "firm-x",
+    "permissions": [
+      "prepare",
+      "confirm",
+      "file"
+    ],
+    "until": 53
+  },
+  {
+    "id": "staff-y",
+    "person": "p6",
+    "company": "firm-y",
+    "permissions": [
+      "prepare"
+    ],
+    "until": 86
+  },
+  {
+    "id": "next-x",
+    "person": "p8",
+    "company": "firm-x",
+    "permissions": [
+      "prepare",
+      "confirm",
+      "file"
+    ],
+    "from_minute": 53
+  },
+  {
+    "id": "agent-old",
+    "agent": "a7",
+    "installation": "i1",
+    "company": "firm-x"
+  },
+  {
+    "id": "agent-new",
+    "agent": "a8",
+    "installation": "i2",
+    "company": "firm-x"
+  }
+]

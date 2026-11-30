@@ -1,0 +1,20 @@
+[
+  {
+    "id": "sent-p3",
+    "company": "firm-x",
+    "period": "p3",
+    "revision": "old-r",
+    "agent": "a7",
+    "sent_at": 24,
+    "acknowledged_at": 25
+  },
+  {
+    "id": "gateway",
+    "window": "mock-tax",
+    "may_defer_reply": true,
+    "periods": [
+      "p3",
+      "p4"
+    ]
+  }
+]
