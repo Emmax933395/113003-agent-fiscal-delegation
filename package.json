@@ -5,8 +5,13 @@
   "engines": {
     "node": "22.23.4"
   },
+  "bin": {
+    "tax-agent": "./bin/tax-agent.cjs"
+  },
   "scripts": {
-    "test": "node --test inventory.test.cjs",
-    "inventory": "node inventory.cjs"
+    "test": "node --test inventory.test.cjs domain.test.cjs",
+    "inventory": "node inventory.cjs",
+    "scenario": "node bin/tax-agent.cjs scenario",
+    "agent": "node bin/tax-agent.cjs"
   }
 }

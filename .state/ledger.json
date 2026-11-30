@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "savedAtMinute": null,
+  "ledger": {
+    "seq": 0,
+    "windowScripts": {},
+    "delegations": [],
+    "drafts": [],
+    "confirmations": [],
+    "submissions": [],
+    "events": []
+  }
+}
